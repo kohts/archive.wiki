@@ -1,7 +1,7 @@
 # Server configuration
 
 * Local mailserver able to send to external world
-
+>
     apt-get install postfix
 
 * rng-tools -- otherwise tomcat7 start up might be slow
