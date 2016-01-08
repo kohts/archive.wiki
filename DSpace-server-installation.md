@@ -38,6 +38,8 @@ quite simple to adjust commands to other Linux distributions).
     apt-get install nginx
 ```
 
+* java 7 -- install Oracle Java 7 according to <https://launchpad.net/~webupd8team/+archive/ubuntu/java>
+
 * postgres 9.4
 ```
     /etc/apt/sources.list: deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main
