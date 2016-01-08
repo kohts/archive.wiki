@@ -32,7 +32,7 @@ quite simple to adjust commands to other Linux distributions).
 
 * postgres 9.4
 ```
-    apt.sources.list: deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main
+    /etc/apt/sources.list: deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main
     wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add –
     apt-get install postgresql-9.4
 ```
@@ -57,3 +57,4 @@ quite simple to adjust commands to other Linux distributions).
 ```
 apt-get install libdatetime-perl liblog-log4perl-perl libtext-csv-perl libxml-simple-perl
 ```
+
