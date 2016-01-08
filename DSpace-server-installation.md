@@ -35,6 +35,16 @@ quite simple to adjust commands to other Linux distributions).
     /etc/apt/sources.list: deb http://apt.postgresql.org/pub/repos/apt/ trusty-pgdg main
     wget --quiet -O - https://www.postgresql.org/media/keys/ACCC4CF8.asc | sudo apt-key add –
     apt-get install postgresql-9.4
+
+    /etc/postgresql/X.Y/main/pg_hba.conf:
+    local   all             postgres                                peer
+    local   all             all                                     peer
+    
+    /etc/postgresql/X.Y/main/postgresql.conf:
+    listen_addresses = 'localhost'
+
+    /etc/init.d/postgresql stop
+    /etc/init.d/postgresql start
 ```
 
 * tomcat 7 -- install to run as dspace user
