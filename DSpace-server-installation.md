@@ -1,3 +1,8 @@
+# Table of Contents
+  * [Introduction](#introduction)
+  * [Server configuration](#server-configuration)
+  * [DSpace installation](#dspace-installation)
+
 # Introduction
 This is a step by step instruction on how to prepare O/S and install
 and configure DSpace 6 from scratch (the process should be quite similar
