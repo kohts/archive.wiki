@@ -120,3 +120,37 @@ apt-get install libdatetime-perl liblog-log4perl-perl libtext-csv-perl libxml-si
 
     # create archive community and collection
 ```
+
+# Initial import of Archive catalog
+
+## Prepare afk-status.txt
+This is basically contents of the archive being imported into DSpace which might be
+(and usually is tracked) in some external system. For A. E. Kohts archives it is afk-status.xls
+exported from Excel to tsv.
+
+After export convert the file to UTF-8 (Notepad++, File -> Encoding -> Convert to UTF-8 without BOM).
+
+In case text is exported as question marks – check that System Locale (Windows language for non-Unicode programs) is Russian.
+
+## Configure tsv_to_dspace.pl
+Configure paths in /etc/tsv_to_dspace.pl (will work for all the users) or in ~/.tsv_to_dspace.pl:
+
+```
+    our $config = {
+        'external_archive_storage_base' => '/_gdm/raw-afk',
+        'docbook_source_base' => '',
+        'docbook_dspace_html_out_base' => '/var/www/html/OUT/afk-works/html-dspace',
+        'docbook_dspace_pdf_out_base' => '/var/www/html/OUT/afk-works/pdf-dspace',
+    };
+    return $config;
+```
+
+Check configuration with the following commands:
+```
+    tsv_to_dspace.pl --dump-config | less
+```
+
+List of scanned documents:
+```
+    tsv_to_dspace.pl --dump-scanned-docs
+```
