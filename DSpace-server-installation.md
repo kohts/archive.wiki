@@ -45,6 +45,10 @@ quite simple to adjust commands to other Linux distributions).
 
     /etc/init.d/postgresql stop
     /etc/init.d/postgresql start
+
+    sudo su - postgres
+    createuser --username=postgres --no-superuser --pwprompt dspace
+    createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
 ```
 
 * tomcat 7 -- install to run as dspace user
