@@ -153,7 +153,7 @@ where aconsole.pl is started from):
     return $config;
 ```
 
-Before running ```aconsole.pl``` run convenience script ```setenv.sh``` which adds
+Before running `aconsole.pl` run convenience script `setenv.sh` which adds
 aconsole.pl into PATH and makes it available without full command-line. It also
 makes available shell completion for aconsole.pl commands (below).
 
