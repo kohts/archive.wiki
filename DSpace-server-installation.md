@@ -124,7 +124,7 @@ apt-get install libdatetime-perl liblog-log4perl-perl libtext-csv-perl libxml-si
     # create archive community and collection
 ```
 
-# Initial import of Archive catalog
+# Initial import of catalog
 
 ## Prepare afk-status.txt
 This is basically contents of the archive being imported into DSpace which might be
@@ -136,7 +136,9 @@ After export convert the file to UTF-8 (Notepad++, File -> Encoding -> Convert t
 In case text is exported as question marks – check that System Locale (Windows language for non-Unicode programs) is Russian.
 
 ## Configure tsv_to_dspace.pl
-Configure paths in /etc/tsv_to_dspace.pl (will work for all the users) or in ~/.tsv_to_dspace.pl:
+Configure paths in /etc/tsv_to_dspace.pl (will work for all the users) or in ~/.tsv_to_dspace.pl
+(docbook_source_base is configured automatically to point to the archive directory,
+where tsv_to_dspace.pl is started from):
 
 ```
     our $config = {
