@@ -81,7 +81,7 @@ quite simple to adjust commands to other Linux distributions).
 
 * aconsole.pl Perl dependencies:
 ```
-apt-get install libdatetime-perl liblog-log4perl-perl libtext-csv-perl libxml-simple-perl
+apt-get install libdatetime-perl liblog-log4perl-perl libtext-csv-perl libxml-simple-perl libjson-perl
 ```
 
 # DSpace installation
@@ -122,21 +122,9 @@ apt-get install libdatetime-perl liblog-log4perl-perl libtext-csv-perl libxml-si
     
     /dspace6/bin/dspace create-administrator
     /dspace6/bin/dspace dsrun org.dspace.administer.MetadataImporter -f /home/petya/github/kohts/archive/trunk/dspace52/config/registries/sdm-archive.xml
-
-    # create archive community and collection
-    
 ```
 
 # Initial import of catalog
-
-## Prepare afk-status.txt
-This is basically contents of the archive being imported into DSpace which might be
-(and usually is tracked) in some external system. For A. E. Kohts archives it is afk-status.xls
-exported from Excel to tsv.
-
-After export convert the file to UTF-8 (Notepad++, File -> Encoding -> Convert to UTF-8 without BOM).
-
-In case text is exported as question marks – check that System Locale (Windows language for non-Unicode programs) is Russian.
 
 ## Configure aconsole.pl
 Configure paths in `/etc/aconsole.pl` (will work for all the users) or in `~/.aconsole.pl`
@@ -166,3 +154,23 @@ List of scanned documents:
 ```
     aconsole.pl --dump-scanned-docs | less
 ```
+
+## Create archive community and collection
+Once DSpace is up and running (with REST module) and `aconsole.pl` is configured
+(as described above) creating community (Archive) and collection (Kohts A.E.)
+is a straight-forward task:
+```
+    aconsole.pl --create-kohtsae-community-and-collection
+```
+
+If the community or collection exist they will not be removed.
+
+## Prepare afk-status.txt
+This is basically contents of the archive being imported into DSpace which might be
+(and usually is tracked) in some external system. For A. E. Kohts archives it is afk-status.xls
+exported from Excel to tsv.
+
+After export convert the file to UTF-8 (Notepad++, File -> Encoding -> Convert to UTF-8 without BOM).
+
+In case text is exported as question marks – check that System Locale (Windows language for non-Unicode programs) is Russian.
+
