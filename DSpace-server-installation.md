@@ -34,6 +34,7 @@ quite simple to adjust commands to other Linux distributions).
 
 * tomcat 7 -- install to run as dspace user
 
+```
      apt-get install tomcat7
      /etc/default/tomcat7
          * TOMCAT6_USER=dspace
@@ -46,4 +47,4 @@ quite simple to adjust commands to other Linux distributions).
      chown -R dspace:dspace /var/cache/tomcat7/*
      chown dspace /var/cache/tomcat7
      chown -R :dspace /etc/tomcat7/*
-
+```
