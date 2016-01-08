@@ -157,5 +157,5 @@ Check configuration with the following commands:
 
 List of scanned documents:
 ```
-    tsv_to_dspace.pl --dump-scanned-docs
+    tsv_to_dspace.pl --dump-scanned-docs | less
 ```
