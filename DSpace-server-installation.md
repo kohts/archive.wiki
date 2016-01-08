@@ -22,7 +22,7 @@ quite simple to adjust commands to other Linux distributions).
 
 * bind9 (local dns caching)
 ```
-    apt-get install named
+    apt-get install bind9
 ```
 
 * nginx
@@ -51,4 +51,9 @@ quite simple to adjust commands to other Linux distributions).
      chown -R dspace:dspace /var/cache/tomcat7/*
      chown dspace /var/cache/tomcat7
      chown -R :dspace /etc/tomcat7/*
+```
+
+* tsv_to_dspace.pl Perl dependencies:
+```
+apt-get install libdatetime-perl liblog-log4perl-perl libtext-csv-perl libxml-simple-perl
 ```
