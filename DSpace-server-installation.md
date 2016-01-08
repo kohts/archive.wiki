@@ -33,17 +33,17 @@ quite simple to adjust commands to other Linux distributions).
     apt-get install postgresql-9.4
 
 * tomcat 7 -- install to run as dspace user
->
->    apt-get install tomcat7
->    /etc/default/tomcat7
->        * TOMCAT6_USER=dspace
->        * TOMCAT6_GROUP=dspace
->        * JAVA_OPTS  = “-Xmx512M -Xms128M -XX:MaxPermSize=256m -Dfile.encoding=UTF-8”
->    chown -R dspace:dspace /var/lib/tomcat7/*
->    chown -R dspace:dspace /var/log/tomcat7/*
->    chown dspace /var/log/tomcat7
->    chown :adm /var/log/tomcat7
->    chown -R dspace:dspace /var/cache/tomcat7/*
->    chown dspace /var/cache/tomcat7
->    chown -R :dspace /etc/tomcat7/*
+
+    apt-get install tomcat7
+    /etc/default/tomcat7
+        * TOMCAT6_USER=dspace
+        * TOMCAT6_GROUP=dspace
+        * JAVA_OPTS  = “-Xmx512M -Xms128M -XX:MaxPermSize=256m -Dfile.encoding=UTF-8”
+    chown -R dspace:dspace /var/lib/tomcat7/*
+    chown -R dspace:dspace /var/log/tomcat7/*
+    chown dspace /var/log/tomcat7
+    chown :adm /var/log/tomcat7
+    chown -R dspace:dspace /var/cache/tomcat7/*
+    chown dspace /var/cache/tomcat7
+    chown -R :dspace /etc/tomcat7/*
 
