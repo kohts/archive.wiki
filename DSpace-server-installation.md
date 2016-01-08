@@ -2,9 +2,9 @@
   * [Introduction](#introduction)
   * [Server configuration](#server-configuration)
   * [DSpace installation](#dspace-installation)
-  * [Initial import of Archive catalog](#initial-import-of-archive-catalog)
+  * [Initial import of catalog](#initial-import-of-catalog)
     * [Prepare afk-status.txt](#prepare-afk-statustxt)
-    * [Configure tsv_to_dspace.pl](#configure-tsv_to_dspacepl)
+    * [Configure aconsole.pl](#configure-aconsolepl)
 
 # Introduction
 This is a step by step instruction on how to prepare O/S and install
@@ -79,7 +79,7 @@ quite simple to adjust commands to other Linux distributions).
     /etc/init.d/tomcat7 start
 ```
 
-* tsv_to_dspace.pl Perl dependencies:
+* aconsole.pl Perl dependencies:
 ```
 apt-get install libdatetime-perl liblog-log4perl-perl libtext-csv-perl libxml-simple-perl
 ```
@@ -124,6 +124,7 @@ apt-get install libdatetime-perl liblog-log4perl-perl libtext-csv-perl libxml-si
     /dspace6/bin/dspace dsrun org.dspace.administer.MetadataImporter -f /home/petya/github/kohts/archive/trunk/dspace52/config/registries/sdm-archive.xml
 
     # create archive community and collection
+    
 ```
 
 # Initial import of catalog
@@ -137,10 +138,10 @@ After export convert the file to UTF-8 (Notepad++, File -> Encoding -> Convert t
 
 In case text is exported as question marks – check that System Locale (Windows language for non-Unicode programs) is Russian.
 
-## Configure tsv_to_dspace.pl
-Configure paths in /etc/tsv_to_dspace.pl (will work for all the users) or in ~/.tsv_to_dspace.pl
+## Configure aconsole.pl
+Configure paths in /etc/aconsole.pl (will work for all the users) or in ~/.aconsole.pl
 (docbook_source_base is configured automatically to point to the archive directory,
-where tsv_to_dspace.pl is started from):
+where aconsole.pl is started from):
 
 ```
     our $config = {
@@ -152,12 +153,16 @@ where tsv_to_dspace.pl is started from):
     return $config;
 ```
 
+Before running ```aconsole.pl``` run convenience script ```setenv.sh``` which adds
+aconsole.pl into PATH and makes it available without full command-line. It also
+makes available shell completion for aconsole.pl commands (below).
+
 Check configuration with the following commands:
 ```
-    tsv_to_dspace.pl --dump-config | less
+    aconsole.pl --dump-config | less
 ```
 
 List of scanned documents:
 ```
-    tsv_to_dspace.pl --dump-scanned-docs | less
+    aconsole.pl --dump-scanned-docs | less
 ```
