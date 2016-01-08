@@ -231,23 +231,23 @@ After loading initial CSV into DSpace don't forget to refresh search index
     /dspace6/bin/dspace index-discovery
 ```
 
-## Export DSpace collection in DSpace Simple Archive Format
-Export just imported collection as SAF.
+## Export DSpace collection in DSpace SAF
+Export just imported collection as Simple Archive Format.
 ```
-    sudo su - dspace
-    mkdir /home/dspace/test3
-    /dspace6/bin/dspace export --id 123456789/4 --type COLLECTION --dest /home/dspace/initial_import5 --number 1
+sudo su - dspace
+mkdir /home/dspace/test3
+/dspace6/bin/dspace export --id 123456789/4 --type COLLECTION --dest /home/dspace/initial_import5 --number 1
 ```
 
-## Associate external bitstreams with the items in the exported DSpace collection
+## Link external bitstreams to SAF collection
 ```
-    sudo su - dspace
-    /home/kohts/github/kohts/archive/trunk/bin/setenv.sh
-    aconsole.pl --external-tsv /home/kohts/afk-status.txt --dspace-exported-collection /home/dspace/initial_import5 --import-bitstreams
+sudo su - dspace
+/home/kohts/github/kohts/archive/trunk/bin/setenv.sh
+aconsole.pl --external-tsv /home/kohts/afk-status.txt --dspace-exported-collection /home/dspace/initial_import5 --import-bitstreams
 ```
 
 ## Import updated DSpace collection
 ```
-    sudo su - dspace
-    dspace itemupdate --eperson upload@archive.nathist.ru --addbitstreams --source /home/dspace/initial_import5
+sudo su - dspace
+dspace itemupdate --eperson upload@archive.nathist.ru --addbitstreams --source /home/dspace/initial_import5
 ```
