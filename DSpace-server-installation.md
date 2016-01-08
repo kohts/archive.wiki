@@ -47,11 +47,17 @@ quite simple to adjust commands to other Linux distributions).
     /etc/init.d/postgresql start
 
     sudo su - postgres
-    createuser --username=postgres --no-superuser --pwprompt dspace
-    createdb --username=postgres --owner=dspace --encoding=UNICODE dspace
+    createuser -U postgres -d -A -P dspace
+
+    sudo su - dspace
+    createdb -U dspace -E UNICODE dspace
+    
+    sudo su - postgres
+    psql dspace
+    CREATE EXTENSION pgcrypto;
 ```
 
-* tomcat 7 -- install to run as dspace user
+* tomcat 7 -- install and configure to run as dspace user
 ```
     apt-get install tomcat7
 
@@ -61,6 +67,7 @@ quite simple to adjust commands to other Linux distributions).
         * JAVA_OPTS  = “-Xmx512M -Xms128M -XX:MaxPermSize=256m -Dfile.encoding=UTF-8”
 
     /etc/init.d/tomcat7 stop
+
     chown -R dspace:dspace /var/lib/tomcat7/*
     chown -R dspace:dspace /var/log/tomcat7/*
     chown dspace /var/log/tomcat7
@@ -68,6 +75,7 @@ quite simple to adjust commands to other Linux distributions).
     chown -R dspace:dspace /var/cache/tomcat7/*
     chown dspace /var/cache/tomcat7
     chown -R :dspace /etc/tomcat7/*
+
     /etc/init.d/tomcat7 start
 ```
 
