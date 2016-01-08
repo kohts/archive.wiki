@@ -139,7 +139,7 @@ After export convert the file to UTF-8 (Notepad++, File -> Encoding -> Convert t
 In case text is exported as question marks – check that System Locale (Windows language for non-Unicode programs) is Russian.
 
 ## Configure aconsole.pl
-Configure paths in /etc/aconsole.pl (will work for all the users) or in ~/.aconsole.pl
+Configure paths in `/etc/aconsole.pl` (will work for all the users) or in `~/.aconsole.pl`
 (docbook_source_base is configured automatically to point to the archive directory,
 where aconsole.pl is started from):
 
