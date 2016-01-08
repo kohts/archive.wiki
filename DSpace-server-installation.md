@@ -2,6 +2,9 @@
   * [Introduction](#introduction)
   * [Server configuration](#server-configuration)
   * [DSpace installation](#dspace-installation)
+  * [Initial import of Archive catalog](#initial-import-of-archive-catalog)
+    * [Prepare afk-status.txt](#prepare-afk-statustxt)
+    * [Configure tsv_to_dspace.pl](#configure-tsv_to_dspacepl)
 
 # Introduction
 This is a step by step instruction on how to prepare O/S and install
