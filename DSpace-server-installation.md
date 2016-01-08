@@ -45,16 +45,6 @@ quite simple to adjust commands to other Linux distributions).
 
     /etc/init.d/postgresql stop
     /etc/init.d/postgresql start
-
-    sudo su - postgres
-    createuser -U postgres -d -A -P dspace
-
-    sudo su - dspace
-    createdb -U dspace -E UNICODE dspace
-    
-    sudo su - postgres
-    psql dspace
-    CREATE EXTENSION pgcrypto;
 ```
 
 * tomcat 7 -- install and configure to run as dspace user
@@ -84,3 +74,44 @@ quite simple to adjust commands to other Linux distributions).
 apt-get install libdatetime-perl liblog-log4perl-perl libtext-csv-perl libxml-simple-perl
 ```
 
+# DSpace installation
+```
+    sudo su - postgres
+    createuser -U postgres -d -A -P dspace
+
+    sudo su - dspace
+    createdb -U dspace -E UNICODE dspace6
+    
+    sudo su - postgres
+    psql dspace6
+    CREATE EXTENSION pgcrypto;
+
+    sudo su -
+    mkdir /dspace6
+    chown dspace:dspace /dspace6
+    
+    sudo su - dspace
+    edit [dspace-source]/build.properties
+        dspace.install.dir: /dspace6
+        dspace.hostname: archive.nathist.ru
+        dspace.baseUrl: http://archive.nathist.ru
+        dspace.name: State Darwin Museum
+        solr.server: http://archive.nathist.ru/solr
+        db.url: jdbc:postgresql://localhost:5432/dspace6
+        mail.server: localhost
+        mail.from.address:
+        mail.feedback.recipient:
+        mail.admin:
+        mail.alert.recipient:
+        mail.registration.notify:
+
+    cd [dspace-source]
+    mvn package
+    cd [dspace-source]/dspace/target/dspace-installer
+    ant fresh_install
+    
+    /dspace6/bin/dspace create-administrator
+    /dspace6/bin/dspace dsrun org.dspace.administer.MetadataImporter -f /home/petya/github/kohts/archive/trunk/dspace52/config/registries/sdm-archive.xml
+
+    # create archive community and collection
+```
