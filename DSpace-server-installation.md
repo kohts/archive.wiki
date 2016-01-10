@@ -5,6 +5,7 @@
   * [Prepare scanned images](#prepare-scanned-images)
   * [Prepare OCRed documents](#prepare-ocred-documents)
     * [Install Docbook suite](#install-docbook-suite)
+    * [Build HTML and PDF for docbook sources](#build-html-and-pdf-for-docbook-sources)
   * [Initial import of catalog](#initial-import-of-catalog)
     * [Configure aconsole.pl](#configure-aconsolepl)
     * [Create archive community and collection](#create-archive-community-and-collection)
