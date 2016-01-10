@@ -88,6 +88,7 @@ quite simple to adjust commands to other Linux distributions).
 * aconsole.pl Perl dependencies:
 ```
 apt-get install libdatetime-perl liblog-log4perl-perl libtext-csv-perl libxml-simple-perl libjson-perl
+cpan install Yandex::Tools
 ```
 
 # DSpace installation
@@ -128,6 +129,33 @@ apt-get install libdatetime-perl liblog-log4perl-perl libtext-csv-perl libxml-si
     
     /dspace6/bin/dspace create-administrator
     /dspace6/bin/dspace dsrun org.dspace.administer.MetadataImporter -f /home/petya/github/kohts/archive/trunk/dspace52/config/registries/sdm-archive.xml
+```
+
+# Prepare scanned images
+Scanned images (prepared by `archive_format.pl`) have been copied to `/_gdm/raw-afk`
+and configured in `/etc/aconsole.pl` as follows:
+```
+    'external_archive_storage_base' => '/_gdm/raw-afk',
+```
+
+# Prepare OCRed documents
+## Install Docbook suite
+```
+    # Makefile is used to generate html and pdf
+    apt-get install make
+
+    # One of the engines for Docbook
+    apt-get install xsltproc
+
+    # Docbook
+    apt-get install docbook-xml docbook-xsl docbook-xsl-doc-html
+
+    # Apache FOP
+    http://www.apache.org/dyn/closer.cgi/xmlgraphics/fop
+    wget http://apache-mirror.rbc.ru/pub/apache/xmlgraphics/fop/binaries/fop-2.0-bin.tar.gz
+    tar zxf fop-2.0-bin.tar.gz
+    mv fop-2.0 /usr/local
+    ln -s /usr/local/fop-2.0/fop /usr/bin/fop
 ```
 
 # Initial import of catalog
