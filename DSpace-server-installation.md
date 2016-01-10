@@ -161,6 +161,11 @@ and configured in `/etc/aconsole.pl` as follows:
     ln -s /usr/local/fop-2.0/fop /usr/bin/fop
 ```
 
+## Build HTML and PDF for docbook sources
+```
+    aconsole.pl --build-docbook-for-dspace --docbook-filename nvf-2116-0383.docbook
+```
+
 # Initial import of catalog
 
 ## Configure aconsole.pl
