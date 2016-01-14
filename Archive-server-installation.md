@@ -5,6 +5,7 @@
   * [Prepare scanned images](#prepare-scanned-images)
   * [Prepare OCRed documents](#prepare-ocred-documents)
     * [Install Docbook suite](#install-docbook-suite)
+    * [Prepare Fonts for PDF output](#prepare-fonts-for-pdf-output)
     * [Build HTML and PDF for docbook sources](#build-html-and-pdf-for-docbook-sources)
   * [Initial import of catalog](#initial-import-of-catalog)
     * [Configure aconsole.pl](#configure-aconsolepl)
@@ -161,6 +162,13 @@ and configured in `/etc/aconsole.pl` as follows:
     mv fop-2.0 /usr/local
     ln -s /usr/local/fop-2.0/fop /usr/bin/fop
 ```
+
+## Prepare Fonts for PDF output
+Originally font "Literaturnaya" was bought from [Paratype](http://www.paratype.com) to generate
+PDF files. According to Paratype license agreement font files can not be distributed,
+so they are not included into the source control (and can actually be replaced with any
+other Cyrillic font (keeping in mind that Literaturnaya was specifically prepared
+for Kohts archive to include several specific characters which were not present in it).
 
 ## Build HTML and PDF for docbook sources
 ```
