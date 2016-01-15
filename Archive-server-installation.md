@@ -42,6 +42,9 @@ quite simple to adjust commands to other Linux distributions).
 * bind9 (local dns caching)
 ```
     apt-get install bind9
+    #
+    # adjust /etc/network/interfaces
+    # dns-nameservers 127.0.0.1
 ```
 
 * nginx
