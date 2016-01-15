@@ -298,4 +298,5 @@ aconsole.pl --external-tsv /home/kohts/afk-status.txt --dspace-exported-collecti
 ```
 sudo su - dspace
 dspace itemupdate --eperson upload@archive.nathist.ru --addbitstreams --source /home/dspace/initial_import5
+dspace index-discovery
 ```
