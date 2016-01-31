@@ -3,7 +3,8 @@ of the creators of State Darwin Museum in Moscow as it was
 planned and implemented since 2009.
 
 The repository contains all the sources except for images of scanned documents
-(which are too big for github). Repository layout is as follows:
+(which are too big for github) and fonts (licensing of which should be cleared up
+before distributing publicly). Repository layout is as follows:
 * `bin/aconsole.pl` -- aids import of A.E. Kohts archive into DSpace (both catalog and import of bitstreams)
 * `bin/setenv.sh` -- helper script (should be run before aconsole.pl)
 * `books/` -- docbook source files
