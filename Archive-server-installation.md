@@ -71,7 +71,7 @@ quite simple to adjust commands to other Linux distributions).
     /etc/init.d/postgresql start
 ```
 
-* tomcat 7 -- install and configure to run as dspace user
+* tomcat 7 -- install and configure to run as dspace user (minimum requirements below)
 ```
     apt-get install tomcat7
 
