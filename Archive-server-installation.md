@@ -47,7 +47,7 @@ quite simple to adjust commands to other Linux distributions).
     # dns-nameservers 127.0.0.1
 ```
 
-* nginx
+* nginx (name-based virtual hosts)
 ```
     apt-get install nginx
 ```
