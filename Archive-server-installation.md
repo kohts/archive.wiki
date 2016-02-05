@@ -137,6 +137,9 @@ cpan install Yandex::Tools
     
     /dspace6/bin/dspace create-administrator
     /dspace6/bin/dspace dsrun org.dspace.administer.MetadataImporter -f /home/petya/github/kohts/archive/trunk/dspace52/config/registries/sdm-archive.xml
+
+    # apply custom changes
+    cp -rf  /home/roman/github/kohts/archive/trunk/dspaces/dspace6 /dspace6
 ```
 
 # Prepare scanned images
