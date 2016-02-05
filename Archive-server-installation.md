@@ -226,7 +226,7 @@ This is a change which makes /rest API available through plain HTTP
 
 # Prepare scanned images
 Scanned images (prepared by `archive_format.pl`) have been copied to `/_gdm/raw-afk`
-and configured in `/etc/aconsole.pl` as follows:
+and configured in `/etc/aconsole-config.pl` as follows:
 ```
     'external_archive_storage_base' => '/_gdm/raw-afk',
 ```
@@ -266,7 +266,7 @@ for Kohts archive to include several specific characters which were not present 
 # Initial import of catalog
 
 ## Configure aconsole.pl
-Configure paths in `/etc/aconsole.pl` (will work for all the users) or in `~/.aconsole.pl`
+Configure paths in `/etc/aconsole-config.pl` (will work for all the users) or in `~/.aconsole.pl`
 (docbook_source_base is configured automatically to point to the archive directory,
 where aconsole.pl is started from):
 
