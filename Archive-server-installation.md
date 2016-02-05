@@ -138,8 +138,86 @@ cpan install Yandex::Tools
     /dspace6/bin/dspace create-administrator
     /dspace6/bin/dspace dsrun org.dspace.administer.MetadataImporter -f /home/petya/github/kohts/archive/trunk/dspace52/config/registries/sdm-archive.xml
 
-    # apply custom changes
-    cp -rf  /home/roman/github/kohts/archive/trunk/dspaces/dspace6 /dspace6
+```
+
+# Applying custom changes
+There're few custom changes that were found to be useful in our installation.
+We do not think these changes are useful for all of the DSpace installations
+(and they even might be sub-optimal, so make your own judgement before
+implementing), but nevertheless they implement some functionality
+which is important for our archive.
+
+All the changes below are presented in so called unified diff format
+(the line which starts with minus sign **-** are the lines which should be
+removed from the file, the lings starting with plus sign **+** are the lines
+which should be added to the file; all other lines should not be changed.
+
+## bin/dspace -Xmx
+Default value of 256m is definitely not enough for
+generating previews for a lot of high resolution images.
+
+Change to 1580m:
+```
+/dspace/bin/dspace
+
+ #Allow user to specify java options through JAVA_OPTS variable
+ if [ "$JAVA_OPTS" = "" ]; then
+   #Default Java to use 256MB of memory
+-  JAVA_OPTS="-Xmx256m -Dfile.encoding=UTF-8"
++  JAVA_OPTS="-Xmx1580m -Dfile.encoding=UTF-8"
+ fi
+
+ # Now invoke Java
+```
+
+## Default UTF-8 encoding for HTML bitstreams in XMLUI
+With default XMLUI web.xml DSpace fails to set correct HTTP header for HTML bitstream
+which makes browsers (at least Chrome) fail guessing the right encoding of HTML document
+and render garbage instead of expected text.
+
+The issue was discussed several times on dspace mailing lists,
+but the only working solution we found is to replace SetCharacterEncoding filter:
+```
+/dspace/webapps/xmlui/WEB-INF/web.xml
+
+   <!--
+     - Declare a filter to force UTF-8 encoding for all servlet requests
+     -->
+   <filter>
+     <filter-name>SetCharacterEncoding</filter-name>
+-    <filter-class>org.dspace.app.xmlui.cocoon.SetCharacterEncodingFilter</filter-class>
++    <filter-class>org.springframework.web.filter.CharacterEncodingFilter</filter-class>
+     <init-param>
+       <param-name>encoding</param-name>
+       <param-value>UTF-8</param-value>
+     </init-param>
++    <init-param>
++      <param-name>forceEncoding</param-name>
++      <param-value>true</param-value>
++    </init-param>
+   </filter>
+
+```
+
+## Allow HTTP for REST API
+This is a change which makes /rest API available through plain HTTP
+(useful for servers without HTTPS)
+```
+/dspace/webapps/rest/WEB-INF/web.xml
+
+     <!-- Security settings and mapping -->
++<!--
+     <security-constraint>
+         <web-resource-collection>
+             <web-resource-name>DSpace REST API</web-resource-name>
+             <url-pattern>/*</url-pattern>
+         </web-resource-collection>
+         <user-data-constraint>
+             <transport-guarantee>CONFIDENTIAL</transport-guarantee>
+         </user-data-constraint>
+     </security-constraint>
++-->
+
 ```
 
 # Prepare scanned images
