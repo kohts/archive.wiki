@@ -140,7 +140,7 @@ cpan install Yandex::Tools
     ant fresh_install
     
     /dspace6/bin/dspace create-administrator
-    /dspace6/bin/dspace dsrun org.dspace.administer.MetadataImporter -f /home/petya/github/kohts/archive/trunk/dspace52/config/registries/sdm-archive.xml
+    /dspace6/bin/dspace dsrun org.dspace.administer.MetadataImporter -f /home/petya/github/kohts/archive/trunk/data/sdm-archive.xml
 
 ```
 
