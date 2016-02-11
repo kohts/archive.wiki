@@ -103,6 +103,11 @@ apt-get install libdatetime-perl liblog-log4perl-perl libtext-csv-perl libxml-si
 cpan install Yandex::Tools
 ```
 
+* ImageMagick (for PDF thumbnails)
+```
+apt-get install imagemagick ghostscript
+```
+
 # DSpace installation
 ```
     sudo su - postgres
