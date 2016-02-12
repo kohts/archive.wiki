@@ -281,6 +281,9 @@ where aconsole.pl is started from):
         'docbook_source_base' => '',
         'docbook_dspace_html_out_base' => '/var/www/html/OUT/afk-works/html-dspace',
         'docbook_dspace_pdf_out_base' => '/var/www/html/OUT/afk-works/pdf-dspace',
+        'dspace_rest_url' => 'http://127.0.0.54:8080/rest',
+        'dspace_upload_user_email' => 'user',
+        'dspace_upload_user_pass' => 'password',
     };
     return $config;
 ```
