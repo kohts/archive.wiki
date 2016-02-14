@@ -5,7 +5,11 @@ and implemented since 2009.
 
 The repository contains all the sources except for images of scanned documents
 (which are too big for github) and fonts (licensing of which should be cleared up
-before distributing publicly). Repository layout is as follows:
+before distributing publicly).
+
+Repository layout with some notes on its contents (as of February 2016
+might be not up-to-date, because of a number of changes related
+to the upcoming public opening of the archive):
 * bin/
   * `aconsole.pl` -- aids import of A.E. Kohts archive into DSpace (both catalog and import of bitstreams)
   * `setenv.sh` -- helper script (should be run before aconsole.pl)
