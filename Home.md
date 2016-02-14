@@ -10,10 +10,10 @@ before distributing publicly). Repository layout is as follows:
   * `aconsole.pl` -- aids import of A.E. Kohts archive into DSpace (both catalog and import of bitstreams)
   * `setenv.sh` -- helper script (should be run before aconsole.pl)
   * `archive_format.pl` -- keeps scanned images named consistently (to some extent)
-* `books/` -- docbook source files
-  * `books/afk-works/` -- docbook source files for the documents from Alexander Erich Kohts archive, as well as the source of "The Works" which were published by the State Darwin Museum in 2013-2015 (three volumes to the date).
+* books/ -- docbook source files
+  * `afk-works/` -- docbook source files for the documents from Alexander Erich Kohts archive, as well as the source of "The Works" which were published by the State Darwin Museum in 2013-2015 (three volumes to the date).
 * data/ -- contains changes and configurations of different DSpace versions which were used for online archive of SDM
   * `sdm-archive.xml` - SDM metadata schema
-* `fonts/` -- configuration file for fop (embedded pdf fonts)
-* `tools/` -- contains few tools used to maintain archive
+* fonts/ -- configuration file for fop (embedded pdf fonts)
+* tools/ -- contains few tools used to maintain archive
   * `tools/prepare-book.pl` -- general formatting rules (runs docbook through tools/filters) for docbook sources
