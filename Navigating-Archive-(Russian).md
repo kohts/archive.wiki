@@ -3,14 +3,22 @@
 # Поиск документов
 
 ## Поиск по периоду описи
-Архив составлен из двух основных групп документов:
-* документов, описанных Новиковой Н.А. в конце 1990-х ([сопроводительная документация](https://www.dropbox.com/sh/plawjce2lbtzzku/AACkqdQfG9azt46-L6UP5sRba)) (документ нужно добавить в архив)
+Архив А.Ф Котс составлен из двух групп документов:
+* фонда, описанного Новиковой Н.А. в конце 1990-х ([сопроводительная документация](https://www.dropbox.com/sh/plawjce2lbtzzku/AACkqdQfG9azt46-L6UP5sRba)) (документ нужно добавить в архив)
   * ["опись Новиковой Н.А."] (http://archive.nathist.ru/xmlui/discover?query="опись Новиковой Н.А.")
   * ["inventory by Novikova N.A."] (http://archive.nathist.ru/xmlui/discover?query="inventory by Novikova N.A.")
-* документов, описанных Калачевой И.П. в 2012 году (ОФ-15845)
+* фонда, описанного Калачевой И.П. в 2012 году (ОФ-15845)
   * ["опись Калачевой И.П."] (http://archive.nathist.ru/xmlui/discover?query="опись Калачевой И.П.")
   * ["inventory by Kalacheva I.P."] (http://archive.nathist.ru/xmlui/discover?query="inventory by Kalacheva I.P.")
 
 ## Поиск по фондовому номеру
-Нужно ввести фондовый номер в строке поиска двойных кавычках, например: ["ОФ-12430/51"](http://archive.nathist.ru/xmlui/discover?query="ОФ-12430/51")
+Нужно ввести фондовый номер в строке поиска в двойных кавычках, например: ["ОФ-12430/51"] (http://archive.nathist.ru/xmlui/discover?query="ОФ-12430/51")
+
+## Поиск по месту хранения
+Параллельно с учетом по фондовому номеру документы привязаны к местам хранения,
+которые уникальны в рамках одной описи (см. поиск по периоду описи). Для поиска
+по месту хранения нужно ввести его в строке поиска в двойных кавычках, например:
+* ["Место хранения 217"] (http://archive.nathist.ru/xmlui/discover?query="Место хранения 217")
+* ["Storage item 217"] (http://archive.nathist.ru/xmlui/discover?query="Storage item 217")
+
 
