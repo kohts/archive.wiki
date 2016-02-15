@@ -1,7 +1,8 @@
 # Введение
+Это краткая инструкция пользователя по работе с архивом А. Ф. Котс,
+реализованном на DSpace, в соответствии с [инструкцией] (https://github.com/kohts/archive/wiki/Archive-server-installation) (с учетом специально подготовленной [схемы метаданных] (https://github.com/kohts/archive/blob/master/trunk/data/sdm-archive.xml)).
 
 # Поиск документов
-
 ## Поиск по периоду описи
 Архив А.Ф Котс составлен из двух групп документов:
 * фонда, описанного Новиковой Н.А. в конце 1990-х ([сопроводительная документация](https://www.dropbox.com/sh/plawjce2lbtzzku/AACkqdQfG9azt46-L6UP5sRba)) (документ нужно добавить в архив)
@@ -21,4 +22,5 @@
 * ["Место хранения 217"] (http://archive.nathist.ru/xmlui/discover?query="Место хранения 217")
 * ["Storage item 217"] (http://archive.nathist.ru/xmlui/discover?query="Storage item 217")
 
+По номеру места хранения находится два документа: один в описи Новикой, другой в описи Калачевой.
 
