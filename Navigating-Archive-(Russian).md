@@ -8,7 +8,7 @@
 * документов, описанных Калачевой И.П. в 2012 году (ОФ-15845)
 
 Документы из фонда, описанного Новиковой Н.А., можно получить так:
-([http://archive.nathist.ru/xmlui/discover?query=опись Новиковой Н.А.] http://archive.nathist.ru/xmlui/discover?query=опись Новиковой Н.А.)
+([http://archive.nathist.ru/xmlui/discover?query=опись Новиковой Н.А.] (http://archive.nathist.ru/xmlui/discover?query=опись Новиковой Н.А.))
 
 Документы из фонда, описанного Калачевой И.П., можно получить так:
 ([http://archive.nathist.ru/xmlui/discover?query=опись Калачевой И.П.] http://archive.nathist.ru/xmlui/discover?query=опись Калачевой И.П.)
