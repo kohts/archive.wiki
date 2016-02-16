@@ -1,6 +1,6 @@
 # Введение
 Это краткая инструкция пользователя по работе с архивом А. Ф. Котс,
-реализованном на DSpace, в соответствии с [инструкцией] (https://github.com/kohts/archive/wiki/Archive-server-installation) (с учетом специально подготовленной [схемы метаданных] (https://github.com/kohts/archive/blob/master/trunk/data/sdm-archive.xml)).
+реализованном на DSpace в соответствии с [инструкцией] (https://github.com/kohts/archive/wiki/Archive-server-installation) (с учетом специально подготовленной [схемы метаданных] (https://github.com/kohts/archive/blob/master/trunk/data/sdm-archive.xml)).
 
 # Поиск документов
 ## Общие правила поиска
