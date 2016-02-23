@@ -108,6 +108,13 @@ cpan install Yandex::Tools
 apt-get install imagemagick ghostscript
 ```
 
+* Raise the limit of the number of open files (update 
+```
+# /etc/security/limits.conf
+* hard nofile 65536
+* soft nofile 65536
+```
+
 # DSpace installation
 ```
     sudo su - postgres
