@@ -1,5 +1,5 @@
 # Introduction
-This is a log of initial import of N.N. Ladygina-Kohts archive into SDM dspace - saved for the future reference.
+This is the log of initial import of N.N. Ladygina-Kohts archive into SDM dspace - saved for the future reference.
 
 # Initial import
 ## Create N.N archive collection
